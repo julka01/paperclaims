@@ -1,0 +1,19 @@
+.DS_Store
+.cache/
+__pycache__/
+*.py[cod]
+
+# Large local research artifacts
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# Common local temp outputs
+*.swp
+*.swo
+
+# Local external research checkout used during development
+iclr-2026/
