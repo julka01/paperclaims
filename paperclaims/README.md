@@ -146,9 +146,6 @@ PYTHONPYCACHEPREFIX=/tmp/paperclaims_pycache python3 -m compileall paperclaims
 
 ## Current Limitation
 
-The main remaining limitation is PDF claim extraction quality. Real multi-column
-papers can still produce noisy or overly long claim chunks, so the verification
-pipeline is stronger than the current PDF segmentation layer.
 
 This is intentionally CLI-first and stdlib-only so it can live inside a
 research repo and be extended quickly.
